@@ -1,0 +1,55 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "InComfort-gateway",
+        "description": "Vul het adres en de inloggegevens van de Lan2RF-gateway in. De verbinding wordt getest voordat hij wordt opgeslagen.",
+        "data": {
+          "host": "Host",
+          "username": "Gebruikersnaam",
+          "password": "Wachtwoord"
+        },
+        "data_description": {
+          "host": "IP-adres of hostnaam van de gateway."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Kan geen verbinding maken met de gateway.",
+      "invalid_auth": "De gebruikersnaam of het wachtwoord is geweigerd."
+    },
+    "abort": {
+      "already_configured": "Deze gateway is al ingesteld."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "status": {
+        "name": "Status"
+      },
+      "fault_code": {
+        "name": "Storingscode"
+      },
+      "rssi": {
+        "name": "RF-signaal"
+      },
+      "tap_temperature": {
+        "name": "Tapwatertemperatuur"
+      }
+    },
+    "binary_sensor": {
+      "burner": {
+        "name": "Brander"
+      },
+      "pump": {
+        "name": "Pomp"
+      },
+      "tapwater": {
+        "name": "Warmwaterkraan"
+      },
+      "fault": {
+        "name": "Storing"
+      }
+    }
+  }
+}

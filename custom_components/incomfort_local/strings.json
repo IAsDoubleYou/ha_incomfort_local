@@ -1,0 +1,55 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "InComfort gateway",
+        "description": "Enter the address and the credentials of the Lan2RF gateway. The connection is tested before it is saved.",
+        "data": {
+          "host": "Host",
+          "username": "Username",
+          "password": "Password"
+        },
+        "data_description": {
+          "host": "IP address or host name of the gateway."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not connect to the gateway.",
+      "invalid_auth": "The user name or password was refused."
+    },
+    "abort": {
+      "already_configured": "This gateway is already set up."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "status": {
+        "name": "Status"
+      },
+      "fault_code": {
+        "name": "Fault code"
+      },
+      "rssi": {
+        "name": "RSSI"
+      },
+      "tap_temperature": {
+        "name": "Tap temperature"
+      }
+    },
+    "binary_sensor": {
+      "burner": {
+        "name": "Burner"
+      },
+      "pump": {
+        "name": "Pump"
+      },
+      "tapwater": {
+        "name": "Hot water tap"
+      },
+      "fault": {
+        "name": "Fault"
+      }
+    }
+  }
+}
