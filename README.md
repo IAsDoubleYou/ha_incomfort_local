@@ -20,7 +20,7 @@ The library behind the built-in integration (`incomfort-client`) treats `000W000
 
 **What you keep.** Devices and entities are named like the built-in ones (`climate.thermostat_1`, `sensor.boiler_pressure`, ...), so existing dashboards and automations need little change. It has its own domain, `incomfort_local`, so it can be installed next to the built-in integration.
 
-**What is different.** It is smaller than the built-in integration: there is no water heater entity (the boiler status is a sensor), no automatic discovery of the gateway and no re-authentication flow. If the password of the gateway changes, remove the integration and add it again.
+**What is different.** It is smaller than the built-in integration: there is no water heater entity (the boiler status is a sensor) and no automatic discovery of the gateway.
 
 ## What you get
 
@@ -69,6 +69,8 @@ Copy `custom_components/incomfort_local` to the `custom_components` folder of yo
 Go to **Settings > Devices & services > Add integration**, choose **Intergas InComfort (local)** and enter the host, user name and password of the gateway. The connection is tested by reading the data of the first boiler, not the heater list.
 
 Device and entity identifiers are built from the host of the gateway and the heater index. The serial number is shown on the device only when the gateway reports a real one.
+
+If the password of the gateway changes, Home Assistant asks you to sign in again; there is no need to remove the integration.
 
 ## Diagnostics
 

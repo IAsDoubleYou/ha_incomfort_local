@@ -14,6 +14,7 @@ First release.
 - A climate entity per room thermostat, to read and set the temperature.
 - Sensors for the central heating and tap water temperature, the pressure, the status, the fault code and the RF signal; binary sensors for the burner, the pump, tap water and a fault.
 - Devices and entities named like the built-in `incomfort` integration.
+- Asks to sign in again when the gateway refuses the credentials.
 - Diagnostics, with the address, the credentials and the serial numbers masked.
 
 [0.1.0]: https://github.com/IAsDoubleYou/homeassistant-incomfort_local/releases/tag/v0.1.0

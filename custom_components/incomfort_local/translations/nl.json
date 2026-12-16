@@ -12,6 +12,14 @@
         "data_description": {
           "host": "IP-adres of hostnaam van de gateway."
         }
+      },
+      "reauth_confirm": {
+        "title": "Opnieuw inloggen op de gateway",
+        "description": "De gateway {name} heeft de gebruikersnaam of het wachtwoord geweigerd. Vul de huidige gegevens in.",
+        "data": {
+          "username": "Gebruikersnaam",
+          "password": "Wachtwoord"
+        }
       }
     },
     "error": {
@@ -19,7 +27,8 @@
       "invalid_auth": "De gebruikersnaam of het wachtwoord is geweigerd."
     },
     "abort": {
-      "already_configured": "Deze gateway is al ingesteld."
+      "already_configured": "Deze gateway is al ingesteld.",
+      "reauth_successful": "De inloggegevens zijn bijgewerkt."
     }
   },
   "entity": {

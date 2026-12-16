@@ -12,6 +12,14 @@
         "data_description": {
           "host": "IP address or host name of the gateway."
         }
+      },
+      "reauth_confirm": {
+        "title": "Sign in to the gateway again",
+        "description": "The gateway {name} refused the user name or password. Enter the current ones.",
+        "data": {
+          "username": "Username",
+          "password": "Password"
+        }
       }
     },
     "error": {
@@ -19,7 +27,8 @@
       "invalid_auth": "The user name or password was refused."
     },
     "abort": {
-      "already_configured": "This gateway is already set up."
+      "already_configured": "This gateway is already set up.",
+      "reauth_successful": "The credentials were updated."
     }
   },
   "entity": {

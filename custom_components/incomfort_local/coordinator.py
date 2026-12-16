@@ -6,6 +6,7 @@ import logging
 
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.core import HomeAssistant
+from homeassistant.exceptions import ConfigEntryAuthFailed
 from homeassistant.helpers.update_coordinator import DataUpdateCoordinator, UpdateFailed
 
 from .client import CannotConnectError, Gateway, HeaterData, InvalidAuthError
@@ -46,5 +47,8 @@ class IncomfortCoordinator(DataUpdateCoordinator[dict[int, HeaterData]]):
                 index: await self.gateway.async_get_data(index)
                 for index in self.heaters
             }
-        except (CannotConnectError, InvalidAuthError) as err:
-            raise UpdateFailed(str(err) or type(err).__name__) from err
+        except InvalidAuthError as err:
+            # Starts the re-authentication flow.
+            raise ConfigEntryAuthFailed from err
+        except CannotConnectError as err:
+            raise UpdateFailed(str(err)) from err
