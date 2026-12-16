@@ -1,6 +1,7 @@
 {
     "domain": "incomfort_local",
     "name": "Intergas InComfort (local)",
+    "categories": ["climate.thermostats_heating"],
     "codeowners": ["@IAsDoubleYou"],
     "config_flow": true,
     "documentation": "https://github.com/IAsDoubleYou/ha_incomfort_local/",
