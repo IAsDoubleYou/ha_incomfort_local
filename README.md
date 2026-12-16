@@ -2,9 +2,25 @@
 
 A small Home Assistant integration for an Intergas boiler behind a **Lan2RF** gateway. It talks to the gateway on your network; nothing goes through a cloud.
 
-## Why this integration?
+## Why this integration, when Home Assistant already has `incomfort`?
 
-The built-in `incomfort` integration refuses gateways that report the placeholder serial number `000W00000` ("No heaters found"), even though the boiler works and the gateway serves live data. This integration identifies a boiler by its position on the gateway (heater 0, 1, ...) and by the gateway host, never by serial number. It has its own domain, so it can run next to the built-in integration, and it names its devices and entities the same way, so dashboards and automations need little change.
+Home Assistant ships an [Intergas InComfort/Intouch Lan2RF](https://www.home-assistant.io/integrations/incomfort/) integration. **If that one works for you, use it.** This integration is for gateways it cannot set up.
+
+**The symptom.** Adding the built-in integration fails, or keeps retrying, with "No heaters found", while the gateway's own web page and the Intergas app work fine.
+
+**The cause.** A gateway lists its boilers in `heaterlist.json` by serial number. Some report a placeholder instead of a real serial number:
+
+```json
+{"heaterlist":["000W00000",null,null,null,null,null,null,null]}
+```
+
+The library behind the built-in integration (`incomfort-client`) treats `000W00000` as "no boiler" and skips it. With only that entry in the list, nothing is left, even though the same gateway serves live data for that boiler at `data.json?heater=0`. There is no setting that changes this.
+
+**What this integration does differently.** It takes every position in the heater list that is not empty, whatever its value, and reads the boiler by that position (heater 0, 1, ...). Devices and entities are identified by the gateway host and that position, never by serial number.
+
+**What you keep.** Devices and entities are named like the built-in ones (`climate.thermostat_1`, `sensor.boiler_pressure`, ...), so existing dashboards and automations need little change. It has its own domain, `incomfort_local`, so it can be installed next to the built-in integration.
+
+**What is different.** It is smaller than the built-in integration: there is no water heater entity (the boiler status is a sensor), no automatic discovery of the gateway and no re-authentication flow. If the password of the gateway changes, remove the integration and add it again.
 
 ## What you get
 
