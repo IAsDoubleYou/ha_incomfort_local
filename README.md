@@ -54,11 +54,11 @@ The target temperature is set as an override on the room thermostat. The thermos
 
 ### Using the Marketplace (Home Assistant 2026.11 and newer)
 
-Open **Settings > Marketplace**, choose **Add from link** and enter `https://github.com/IAsDoubleYou/homeassistant-incomfort_local`. Then install **Intergas InComfort (local)**.
+Open **Settings > Marketplace**, choose **Add from link** and enter `https://github.com/IAsDoubleYou/ha_incomfort_local`. Then install **Intergas InComfort (local)**.
 
 ### Using [HACS](https://hacs.xyz/) (Home Assistant 2026.10 and older)
 
-Open HACS, add `https://github.com/IAsDoubleYou/homeassistant-incomfort_local` as a custom repository of type **Integration**, download it and restart Home Assistant.
+Open HACS, add `https://github.com/IAsDoubleYou/ha_incomfort_local` as a custom repository of type **Integration**, download it and restart Home Assistant.
 
 ### Manual
 
@@ -89,4 +89,4 @@ The decoding of the gateway data and the list of display codes follow the [`inco
 
 ## Support
 
-Open an [issue](https://github.com/IAsDoubleYou/homeassistant-incomfort_local/issues) for bugs and questions. Include the diagnostics file.
+Open an [issue](https://github.com/IAsDoubleYou/ha_incomfort_local/issues) for bugs and questions. Include the diagnostics file.

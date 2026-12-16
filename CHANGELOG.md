@@ -17,4 +17,4 @@ First release.
 - Asks to sign in again when the gateway refuses the credentials.
 - Diagnostics, with the address, the credentials and the serial numbers masked.
 
-[0.1.0]: https://github.com/IAsDoubleYou/homeassistant-incomfort_local/releases/tag/v0.1.0
+[0.1.0]: https://github.com/IAsDoubleYou/ha_incomfort_local/releases/tag/v0.1.0
