@@ -1,4 +1,10 @@
-# Intergas InComfort (local) for Home Assistant
+# <img src="https://raw.githubusercontent.com/IAsDoubleYou/ha_incomfort_local/main/custom_components/incomfort_local/brand/icon.png" height="48"> Intergas InComfort (local) for Home Assistant
+
+[![HACS Custom][hacs_shield]][hacs]
+[![GitHub Latest Release][releases_shield]][latest_release]
+[![GitHub Downloads (latest Release)][downloads_latest_shield]][latest_release]
+[![GitHub All Releases][downloads_total_shield]][releases]
+[![Tests][tests_shield]][tests]
 
 A small Home Assistant integration for an Intergas boiler behind a **Lan2RF** gateway. It talks to the gateway on your network; nothing goes through a cloud.
 
@@ -90,3 +96,13 @@ The decoding of the gateway data and the list of display codes follow the [`inco
 ## Support
 
 Open an [issue](https://github.com/IAsDoubleYou/ha_incomfort_local/issues) for bugs and questions. Include the diagnostics file.
+
+[hacs_shield]: https://img.shields.io/badge/HACS-Custom-41BDF5.svg?style=flat-square
+[hacs]: https://github.com/hacs/integration
+[latest_release]: https://github.com/IAsDoubleYou/ha_incomfort_local/releases/latest
+[releases_shield]: https://img.shields.io/github/v/release/IAsDoubleYou/ha_incomfort_local?style=flat-square
+[releases]: https://github.com/IAsDoubleYou/ha_incomfort_local/releases/
+[downloads_total_shield]: https://img.shields.io/github/downloads/IAsDoubleYou/ha_incomfort_local/total?style=flat-square
+[downloads_latest_shield]: https://img.shields.io/github/downloads/IAsDoubleYou/ha_incomfort_local/latest/total?style=flat-square
+[tests_shield]: https://img.shields.io/github/actions/workflow/status/IAsDoubleYou/ha_incomfort_local/tests.yaml?branch=main&label=tests&style=flat-square
+[tests]: https://github.com/IAsDoubleYou/ha_incomfort_local/actions/workflows/tests.yaml
